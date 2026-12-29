@@ -1,0 +1,145 @@
+.navbar {
+     width: 100%;
+     padding: 20px 8%;
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     background-color: var(--card-color);
+     border-bottom: 1px solid var(--border-color);
+     position: sticky;
+     top: 0;
+     z-index: 1000;
+}
+
+.logo {
+     font-size: 28px;
+     font-weight: bold;
+     color: var(--text-color);
+}
+
+.logo span {
+     color: var(--accent-color);
+}
+
+.nav-links {
+     display: flex;
+     gap: 30px;
+     list-style: none;
+}
+
+.nav-links a {
+     color: var(--secondary-color);
+     transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible,
+.nav-links a.active {
+     color: var(--accent-color);
+}
+
+.nav-actions {
+     display: flex;
+     align-items: center;
+     gap: 15px;
+}
+
+.theme-btn,
+.menu-btn {
+     border: none;
+     background: transparent;
+     color: var(--text-color);
+     font-size: 22px;
+     cursor: pointer;
+     transition: 0.3s;
+}
+
+.theme-btn:hover,
+.menu-btn:hover {
+     color: var(--accent-color);
+}
+
+.theme-btn:focus-visible,
+.menu-btn:focus-visible,
+.hire-btn:focus-visible,
+.nav-links a:focus-visible {
+     outline: 2px solid var(--accent-color);
+     outline-offset: 3px;
+}
+
+.hire-btn {
+     background: var(--btn-bg);
+     color: var(--btn-text);
+     font-weight: 600;
+     text-shadow: var(--btn-text-shadow);
+     padding: 10px 22px;
+     border-radius: 6px;
+     transition: 0.3s;
+}
+
+.hire-btn:hover {
+     background: var(--btn-hover);
+     box-shadow: var(--btn-shadow);
+     transform: translateY(-2px);
+}
+
+.menu-btn {
+     display: none;
+}
+
+.menu-overlay {
+     display: none;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+     .navbar {
+          padding: 18px 5%;
+     }
+
+     .nav-links {
+          position: fixed;
+          top: 0;
+          right: -260px;
+          width: 250px;
+          height: 100vh;
+          background-color: var(--card-color);
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 100px 35px;
+          gap: 30px;
+          transition: right 0.4s ease;
+          z-index: 1002;
+     }
+
+     .nav-links.active {
+          right: 0;
+     }
+
+     .nav-links li {
+          width: 100%;
+     }
+
+     .nav-links a {
+          font-size: 17px;
+     }
+
+     .menu-btn {
+          display: block;
+          z-index: 1003;
+     }
+
+     .hire-btn {
+          display: none;
+     }
+
+     .menu-overlay {
+          display: block;
+          position: fixed;
+          inset: 0;
+          background: var(--overlay-bg);
+          z-index: 1001;
+     }
+}

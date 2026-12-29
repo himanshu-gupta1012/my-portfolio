@@ -1,0 +1,39 @@
+.scroll-top {
+     position: fixed;
+     bottom: 30px;
+     right: 30px;
+
+     width: 45px;
+     height: 45px;
+
+     border: none;
+     border-radius: 10px;
+
+     background: var(--btn-bg);
+     color: var(--btn-text);
+     box-shadow: var(--btn-shadow);
+
+     font-size: 25px;
+     cursor: pointer;
+
+     z-index: 999;
+
+     transition: 0.3s;
+}
+
+.scroll-top:hover {
+     background: var(--btn-hover);
+     transform: translateY(-5px);
+}
+
+.scroll-top:focus-visible {
+     outline: 2px solid var(--accent-color);
+     outline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+     .scroll-top {
+          right: 15px;
+          bottom: 20px;
+     }
+}
